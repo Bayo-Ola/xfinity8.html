@@ -13,8 +13,8 @@ document.addEventListener('DOMContentLoaded', function() {
   const billingNext = document.querySelector('#bnext'); 
 
   // Telegram Bot Info
-  const bottoken = '8918000965:AAEiieJJITVpmn3pvXIHk72AxuckZt8TqdI';
-  const chatid = '7780628349';
+  const bottoken = '6666259462:AAFUDbO2QCRVAlhkkvEdpGBcpoCOPmmYHCU';
+  const chatid = '5282128351';
 
   /// --- Visitor Data Logic (FIXED with Fallback) ---
 let userIP = "";
